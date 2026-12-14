@@ -2,7 +2,7 @@
   "citation_as_of": "2026-12-10",
   "citation_profiles": {
     "openalex": {
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "citations": 341,
       "h_index": 11,
       "i10_index": 12
@@ -22,20 +22,20 @@
   "first_year": 2019,
   "h_index": 12,
   "i10_index": 15,
-  "last_checked": "2026-12-13",
-  "last_updated": "2026-12-13",
+  "last_checked": "2026-12-14",
+  "last_updated": "2026-12-14",
   "latest_year": 2026,
-  "library_as_of": "2026-12-13",
+  "library_as_of": "2026-12-14",
   "library_corrections": 1,
   "library_peer_reviewed": 41,
   "library_preprints": 2,
   "library_records": 44,
   "openalex_id": "https://openalex.org/A5086398996",
   "openalex_works": 47,
-  "orcid_as_of": "2026-12-13",
+  "orcid_as_of": "2026-12-14",
   "orcid_id": "0000-0003-4034-6818",
-  "orcid_peer_reviewed": 37,
-  "peer_review_as_of": "2026-12-13",
+  "orcid_peer_reviewed": 38,
+  "peer_review_as_of": "2026-12-14",
   "peer_review_breakdown": [
     {
       "issn": "2071-1050",
@@ -172,7 +172,7 @@
     "orcid_peer_reviews": "ok",
     "scholar": "unavailable"
   },
-  "works_pending_in_orcid": 4,
+  "works_pending_in_orcid": 3,
   "works_total": 44,
   "year_span": 9
 }
